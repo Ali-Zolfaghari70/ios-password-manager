@@ -1,0 +1,333 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000070 /* PasswortManagerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000040 /* PasswortManagerApp.swift */; };
+		A00000000000000000000071 /* PasswordEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000041 /* PasswordEntry.swift */; };
+		A00000000000000000000072 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000042 /* KeychainStore.swift */; };
+		A00000000000000000000073 /* PasswordListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000043 /* PasswordListViewModel.swift */; };
+		A00000000000000000000074 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000044 /* ContentView.swift */; };
+		A00000000000000000000075 /* AddPasswordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000045 /* AddPasswordView.swift */; };
+		A00000000000000000000076 /* PasswordDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000046 /* PasswordDetailView.swift */; };
+		A00000000000000000000077 /* PasswordManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000050 /* PasswordManagerTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		74FC5F2530D2D74E00E04F10 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A00000000000000000000002;
+			remoteInfo = PasswortManager;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000030 /* PasswortManager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PasswortManager.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000031 /* PasswortManagerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PasswortManagerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000040 /* PasswortManagerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswortManagerApp.swift; sourceTree = "<group>"; };
+		A00000000000000000000041 /* PasswordEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordEntry.swift; sourceTree = "<group>"; };
+		A00000000000000000000042 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		A00000000000000000000043 /* PasswordListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordListViewModel.swift; sourceTree = "<group>"; };
+		A00000000000000000000044 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A00000000000000000000045 /* AddPasswordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddPasswordView.swift; sourceTree = "<group>"; };
+		A00000000000000000000046 /* PasswordDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordDetailView.swift; sourceTree = "<group>"; };
+		A00000000000000000000050 /* PasswordManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordManagerTests.swift; sourceTree = "<group>"; };
+		A00000000000000000000060 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000092 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00000000000000000000093 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000010 = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000012 /* PasswortManager */,
+				A00000000000000000000013 /* A1_iOS_PasswortManagerTests */,
+				A00000000000000000000014 /* Supporting Files */,
+				A00000000000000000000011 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000000000000000000011 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000030 /* PasswortManager.app */,
+				A00000000000000000000031 /* PasswortManagerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000012 /* PasswortManager */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000040 /* PasswortManagerApp.swift */,
+				A00000000000000000000041 /* PasswordEntry.swift */,
+				A00000000000000000000042 /* KeychainStore.swift */,
+				A00000000000000000000043 /* PasswordListViewModel.swift */,
+				A00000000000000000000044 /* ContentView.swift */,
+				A00000000000000000000045 /* AddPasswordView.swift */,
+				A00000000000000000000046 /* PasswordDetailView.swift */,
+			);
+			path = PasswortManager;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000013 /* A1_iOS_PasswortManagerTests */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000050 /* PasswordManagerTests.swift */,
+			);
+			path = A1_iOS_PasswortManagerTests;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000014 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000060 /* Info.plist */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000000000000000000002 /* PasswortManager */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000021 /* Build configuration list for PBXNativeTarget "PasswortManager" */;
+			buildPhases = (
+				A00000000000000000000090 /* Sources */,
+				A00000000000000000000092 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PasswortManager;
+			productName = PasswortManager;
+			productReference = A00000000000000000000030 /* PasswortManager.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A00000000000000000000003 /* PasswortManagerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000022 /* Build configuration list for PBXNativeTarget "PasswortManagerTests" */;
+			buildPhases = (
+				A00000000000000000000091 /* Sources */,
+				A00000000000000000000093 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				74FC5F2630D2D74E00E04F10 /* PBXTargetDependency */,
+			);
+			name = PasswortManagerTests;
+			productName = PasswortManagerTests;
+			productReference = A00000000000000000000031 /* PasswortManagerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A00000000000000000000002 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					A00000000000000000000003 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = A00000000000000000000002;
+					};
+				};
+			};
+			buildConfigurationList = A00000000000000000000020 /* Build configuration list for PBXProject "PasswortManager" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00000000000000000000010;
+			productRefGroup = A00000000000000000000011 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00000000000000000000002 /* PasswortManager */,
+				A00000000000000000000003 /* PasswortManagerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000090 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000070 /* PasswortManagerApp.swift in Sources */,
+				A00000000000000000000071 /* PasswordEntry.swift in Sources */,
+				A00000000000000000000072 /* KeychainStore.swift in Sources */,
+				A00000000000000000000073 /* PasswordListViewModel.swift in Sources */,
+				A00000000000000000000074 /* ContentView.swift in Sources */,
+				A00000000000000000000075 /* AddPasswordView.swift in Sources */,
+				A00000000000000000000076 /* PasswordDetailView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00000000000000000000091 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000077 /* PasswordManagerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		74FC5F2630D2D74E00E04F10 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A00000000000000000000002 /* PasswortManager */;
+			targetProxy = 74FC5F2530D2D74E00E04F10 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A000000000000000000000A0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A000000000000000000000A1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A000000000000000000000A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PasswortManager/Info.plist;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Face ID schützt deine gespeicherten Passwörter.";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = at.fhjoanneum.passwordmanager;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A000000000000000000000A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PasswortManager/Info.plist;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Face ID schützt deine gespeicherten Passwörter.";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = at.fhjoanneum.passwordmanager;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A000000000000000000000A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_TEST_RUNNER = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = at.fhjoanneum.passwordmanager.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PasswortManager.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PasswortManager";
+			};
+			name = Debug;
+		};
+		A000000000000000000000A5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_TEST_RUNNER = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = at.fhjoanneum.passwordmanager.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PasswortManager.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PasswortManager";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000000000000000000020 /* Build configuration list for PBXProject "PasswortManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A000000000000000000000A0 /* Debug */,
+				A000000000000000000000A1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000000000000000000021 /* Build configuration list for PBXNativeTarget "PasswortManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A000000000000000000000A2 /* Debug */,
+				A000000000000000000000A3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000000000000000000022 /* Build configuration list for PBXNativeTarget "PasswortManagerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A000000000000000000000A4 /* Debug */,
+				A000000000000000000000A5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000000000000000000001 /* Project object */;
+}
